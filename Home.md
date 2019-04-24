@@ -16,6 +16,16 @@ struct och pekare mm.
 
 # Idag (24/4)
 ## Vad har jag gjort?
+Jag har börjat jobba på hangman i C för att lära mig hur det fungerar.
+## Vad har jag lärt dig?
+Felsökning och vilka typer jag ska använda när och hur jag ska använda dem
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+Jag vet inte exakt hur jag ska göra en lista som man inte behöver specificera storleken på för när jag hämtar alla ord från en fil. Jag har också lite problem med att ta ut ett slumpmässigt element ur den.
+## Vad vill jag lära dig mer om?
+Det skulle nog vara typer och vilka man ska använda när osv.
+
+# Idag (25/4)
+## Vad har jag gjort?
 
 ## Vad har jag lärt dig?
 
