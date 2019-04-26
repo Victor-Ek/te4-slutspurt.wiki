@@ -26,9 +26,20 @@ Det skulle nog vara typer och vilka man ska använda när osv.
 
 # Idag (25/4)
 ## Vad har jag gjort?
+Idag har jag fortsatt med hangman, har fortfarande problem med hur jag ska hämta alla namn från en fil och spara dem i en lista dock
+## Vad har jag lärt dig?
+Jag har lärt mig mer om hur C är jobbigt och tvingar en göra allt själv, inte nice.
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+Förstår fortfarande inte hur jag ska göra listan lika stor som antalet rader jag har i min fil
+## Vad vill jag lära dig mer om?
+Än en gång typer.
+
+# Idag (26/4)
+## Vad har jag gjort?
 
 ## Vad har jag lärt dig?
 
 ## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
 
 ## Vad vill jag lära dig mer om?
+
