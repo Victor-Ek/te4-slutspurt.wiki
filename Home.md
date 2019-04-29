@@ -36,10 +36,18 @@ Förstår fortfarande inte hur jag ska göra listan lika stor som antalet rader 
 
 # Idag (26/4)
 ## Vad har jag gjort?
+Jag började på att göra hemsidan igen eftersom jag fastnade på C, dock fastnade jag på att sätta in värden i databasen, jag har inte riktigt förstått sequel än.
+## Vad har jag lärt dig?
+Jag lärde mig lite om `join` och hur det fungerar när jag hjälpte Ville.
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+Jag förstår inte helt hur man skickar in data med sequel så att den "rengör" värdena.
+## Vad vill jag lära dig mer om?
+sequel och hur man skickar in data
+# Idag (29/4)
+## Vad har jag gjort?
 
 ## Vad har jag lärt dig?
 
 ## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
 
 ## Vad vill jag lära dig mer om?
-
