@@ -45,6 +45,15 @@ Jag förstår inte helt hur man skickar in data med sequel så att den "rengör"
 sequel och hur man skickar in data
 # Idag (29/4)
 ## Vad har jag gjort?
+Jag fixa lite med github och förstod hur sequel fungerade, efter det började jag med C igen
+## Vad har jag lärt dig?
+Hur man insertar med RÅ sql i sequel
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+ännu en gång, pekare osv i c
+## Vad vill jag lära dig mer om?
+peeeeekare :(
+# Idag (30/4)
+## Vad har jag gjort?
 
 ## Vad har jag lärt dig?
 
