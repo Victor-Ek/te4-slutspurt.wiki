@@ -54,6 +54,16 @@ Hur man insertar med RÅ sql i sequel
 peeeeekare :(
 # Idag (30/4)
 ## Vad har jag gjort?
+Fick inte så mycket gjort, men började spana på att göra examensarbetet
+## Vad har jag lärt dig?
+inget riktigt ännu
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+Det var inga svåra texter som jag läste så inget speciellt utan allt förklarades bra
+## Vad vill jag lära dig mer om?
+Varför tester inte skulle funka som dokumentation
+
+# Idag (2/5)
+## Vad har jag gjort?
 
 ## Vad har jag lärt dig?
 
