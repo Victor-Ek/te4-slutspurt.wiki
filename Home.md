@@ -70,3 +70,30 @@ Varför tester inte skulle funka som dokumentation
 ## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
 
 ## Vad vill jag lära dig mer om?
+
+# Idag (3/5)
+## Vad har jag gjort?
+Snackat med Fredrik om vad jag kan ta upp och lite om hur man kan skriva och framföra talet. Även börjat lite på hur jag ska strukturera mm.
+## Vad har jag lärt dig?
+Lite om blixttal och hur man kan söka bättre efter källor
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+inget
+## Vad vill jag lära dig mer om?
+Mitt ämne :P
+# Idag (6/5)
+## Vad har jag gjort?
+Haft genomgång med Fredrik och pappa Berg
+## Vad har jag lärt dig?
+Dokument databaser och hur vi ska hålla våra presentationer
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+TimeSeries databas har jag ingen aning om vad det är, inte för att något förklarades om det ändå men jag förstod det inte antar jag
+## Vad vill jag lära dig mer om?
+Vill lära mig lite mer om TimeSeries databas för det verkar intressant
+# Idag (7/5)
+## Vad har jag gjort?
+
+## Vad har jag lärt dig?
+
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+
+## Vad vill jag lära dig mer om?
