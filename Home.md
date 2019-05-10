@@ -91,9 +91,36 @@ TimeSeries databas har jag ingen aning om vad det är, inte för att något för
 Vill lära mig lite mer om TimeSeries databas för det verkar intressant
 # Idag (7/5)
 ## Vad har jag gjort?
-
+Blev inte så mycket gjort faktis, mest hjälpte jag andra lite
 ## Vad har jag lärt dig?
-
+Jag har uppfriskat minnet om hur man gör ORM
 ## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+Inget jag inte förstod
+## Vad vill jag lära dig mer om?
+dom kommande inläggen kommer jag vilja lära mig mer om mitt ämne om det inte står någon annat
+# Idag (8/5)
+## Vad har jag gjort?
+Skrev bara mer på examensarbetet
+## Vad har jag lärt dig?
+Jag har läst en artikel om hur tester och dokumentation har varit viktigt för deras projekt
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+jag förstod allt
+## Vad vill jag lära dig mer om?
 
+# Idag (9/5)
+## Vad har jag gjort?
+Skrev mer på examensarbetet
+## Vad har jag lärt dig?
+inget nytt, bara skrivit
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+jag förstod allt
+## Vad vill jag lära dig mer om?
+
+# Idag (10/5)
+## Vad har jag gjort?
+skrivit mer på examensarbete
+## Vad har jag lärt dig?
+inget speciellt, sett lite dock på hur Mike gör sin keynote fancy
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+förstod än en gång allt för inget speciellt nytt
 ## Vad vill jag lära dig mer om?
