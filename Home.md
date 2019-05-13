@@ -124,3 +124,12 @@ inget speciellt, sett lite dock på hur Mike gör sin keynote fancy
 ## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
 förstod än en gång allt för inget speciellt nytt
 ## Vad vill jag lära dig mer om?
+
+# Idag (13/5)
+## Vad har jag gjort?
+skrivit mer på examensarbete idag med ska ni veta
+## Vad har jag lärt dig?
+inget speciellt vad jag kan komma på
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+förstod än en gång allt för det var inget speciellt nytt
+## Vad vill jag lära dig mer om?
