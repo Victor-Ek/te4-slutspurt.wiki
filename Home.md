@@ -146,5 +146,5 @@ Jag har skrivit mer på examensarbetet
 ## Vad har jag lärt dig?
 Lite om fördelarna och nackdelarna med doctest och swaggers test
 ## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
-jag var med på alla begrepp vilket kändes gött, had jag inte gjort 2-3 års sedan 👍
+jag var med på alla begrepp vilket kändes gött, hade jag inte gjort 2-3 års sedan 👍
 ## Vad vill jag lära dig mer om?
