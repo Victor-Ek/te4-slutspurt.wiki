@@ -142,9 +142,9 @@ förstod än en gång allt för det var inget speciellt nytt
 
 # Idag (16/5)
 ## Vad har jag gjort?
-
+Jag har skrivit mer på examensarbetet
 ## Vad har jag lärt dig?
-
+Lite om fördelarna och nackdelarna med doctest och swaggers test
 ## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
-
+jag var med på alla begrepp vilket kändes gött, had jag inte gjort 2-3 års sedan 👍
 ## Vad vill jag lära dig mer om?
