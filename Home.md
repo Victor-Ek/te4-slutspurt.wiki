@@ -133,3 +133,18 @@ inget speciellt vad jag kan komma på
 ## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
 förstod än en gång allt för det var inget speciellt nytt
 ## Vad vill jag lära dig mer om?
+
+# Idag (14/5)
+## Sjuk
+
+# Idag (15/5)
+## Sjuk
+
+# Idag (16/5)
+## Vad har jag gjort?
+
+## Vad har jag lärt dig?
+
+## Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+
+## Vad vill jag lära dig mer om?
